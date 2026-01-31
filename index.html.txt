@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>New Message ❤️</title>
+<style>
+  body {
+    background: #0b0b10;
+    color: white;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .mail {
+    text-align: center;
+    cursor: pointer;
+    animation: float 2.5s ease-in-out infinite;
+  }
+  .icon {
+    font-size: 90px;
+  }
+  .heart {
+    font-size: 28px;
+    margin-top: -10px;
+  }
+  p {
+    opacity: 0.8;
+    margin-top: 12px;
+  }
+  @keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+
+<div class="mail" onclick="openLetter()">
+  <div class="icon">📧</div>
+  <div class="heart">❤️❤️❤️</div>
+  <p>New message</p>
+</div>
+
+<script>
+  function openLetter() {
+    window.location.href = "letter.html";
+  }
+</script>
+
+</body>
+</html>

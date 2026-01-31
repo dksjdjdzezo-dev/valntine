@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Zaid ❤️ Ivana</title>
+<style>
+  body {
+    background: linear-gradient(135deg, #0b0b10, #2a0f24);
+    color: #f6eaff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  .card {
+    background: rgba(255,255,255,0.08);
+    padding: 32px;
+    border-radius: 20px;
+    max-width: 420px;
+    box-shadow: 0 0 40px rgba(255, 80, 150, 0.3);
+  }
+  h1 {
+    font-size: 2.1em;
+    margin-bottom: 10px;
+  }
+  p {
+    line-height: 1.7;
+    margin: 12px 0;
+    font-size: 1.1em;
+  }
+  iframe {
+    margin-top: 18px;
+    border-radius: 12px;
+  }
+  small {
+    opacity: 0.75;
+    display: block;
+    margin-top: 18px;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>Ivana ❤️</h1>
+
+  <p>
+    Distance never made me doubt us.<br>
+    It only showed me how real this is.
+  </p>
+
+  <p>
+    Every night apart<br>
+    is just another step<br>
+    closer to the day we won’t be.
+  </p>
+
+  <p>
+    Happy Valentine’s.
+  </p>
+
+  <!-- YouTube song -->
+  <iframe width="100%" height="170"
+    src="https://www.youtube.com/embed/XRZRYBYgm9A?autoplay=1"
+    frameborder="0"
+    allow="autoplay; encrypted-media"
+    allowfullscreen>
+  </iframe>
+
+  <small>— Zaid</small>
+</div>
+
+</body>
+</html>
